@@ -26,7 +26,7 @@ export default function Hero({
   backgroundImage,
   backgroundVideo,
   title = "Adbetton - Maçonnerie générale et pose de menuiserie",
-  description = "Auto-entrepreneur spécialisé en maçonnerie générale (gros second œuvre) et pose de menuiserie. Votre partenaire de confiance pour tous vos projets de construction et rénovation en Bretagne et Normandie.",
+  description = "Auto-entrepreneur spécialisé en maçonnerie générale (gros second œuvre) et pose de menuiserie dans le secteur du bâtiment. Votre partenaire de confiance pour tous vos projets de construction et rénovation en Bretagne et Normandie.",
   bulletPoints = [
     "Auto-entrepreneur avec garantie décennale",
     "Équipe de 2 professionnels expérimentés",
