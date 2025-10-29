@@ -5,32 +5,32 @@ import Footer from "../components/Footer";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Adbetton - Maçonnerie Générale & Pose de Menuiserie en Bretagne et Normandie",
-  description: "Adbetton, auto-entrepreneur spécialisé en maçonnerie générale (gros second œuvre) et pose de menuiserie. Devis gratuit en Ille-et-Vilaine, Côtes-d'Armor et Manche. Garantie décennale.",
-  keywords: "maçonnerie générale Bretagne, gros second œuvre Ille-et-Vilaine, pose menuiserie Côtes-d'Armor, artisan maçon Manche, construction Bretagne, maçon Rennes, menuiserie Saint-Brieuc, maçonnerie Cherbourg, gros œuvre, cloisons, devis gratuit, Adbetton, travaux maison, garantie décennale, auto-entrepreneur bâtiment",
-  authors: [{ name: "Adbetton" }],
-  creator: "Adbetton",
-  publisher: "Adbetton",
+  title: "SL Batiment - Gros Œuvre, Sol Dur & Plâtrerie en Île-de-France",
+  description: "SL Batiment, entreprise spécialisée en gros œuvre, sol dur et plâtrerie. Intervention en Île-de-France. Devis gratuit et expertise professionnelle pour tous vos projets de construction.",
+  keywords: "gros œuvre Île-de-France, sol dur Paris, plâtrerie région parisienne, maçonnerie générale, construction bâtiment, artisan maçon, carrelage, béton ciré, cloisons placo, SL Batiment, devis gratuit, travaux construction, rénovation bâtiment",
+  authors: [{ name: "SL Batiment" }],
+  creator: "SL Batiment",
+  publisher: "SL Batiment",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://adbetton.fr"),
+  metadataBase: new URL("https://slbatiment.fr"),
   alternates: {
-    canonical: "https://adbetton.fr",
+    canonical: "https://slbatiment.fr",
   },
   openGraph: {
-    title: "Adbetton - Maçonnerie Générale & Pose de Menuiserie en Bretagne et Normandie",
-    description: "Adbetton, auto-entrepreneur spécialisé en maçonnerie générale (gros second œuvre) et pose de menuiserie. Devis gratuit en Ille-et-Vilaine, Côtes-d'Armor et Manche.",
-    url: "https://adbetton.fr",
-    siteName: "Adbetton - Maçonnerie Générale",
+    title: "SL Batiment - Gros Œuvre, Sol Dur & Plâtrerie en Île-de-France",
+    description: "SL Batiment, entreprise spécialisée en gros œuvre, sol dur et plâtrerie. Intervention en Île-de-France. Devis gratuit et expertise professionnelle.",
+    url: "https://slbatiment.fr",
+    siteName: "SL Batiment - Gros Œuvre & Plâtrerie",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Adbetton - Maçonnerie Générale en Bretagne et Normandie",
+        alt: "SL Batiment - Gros Œuvre, Sol Dur & Plâtrerie en Île-de-France",
       },
     ],
     locale: "fr_FR",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Adbetton - Maçonnerie Générale & Pose de Menuiserie",
-    description: "Auto-entrepreneur en Bretagne et Normandie. Maçonnerie générale, pose de menuiserie. Devis gratuit.",
+    title: "SL Batiment - Gros Œuvre, Sol Dur & Plâtrerie",
+    description: "Entreprise en Île-de-France. Gros œuvre, sol dur, plâtrerie. Devis gratuit.",
     images: ["/og-image.jpg"],
   },
   robots: {

@@ -16,12 +16,14 @@ import {
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [showFloatingButton, setShowFloatingButton] = useState(false);
-  const phoneNumber = "07 49 22 93 92";
+  const phoneNumber = "06 49 09 68 33";
 
   const navigationLinks = [
     { name: 'Mon expertise', href: '#expertise' },
     { name: 'Services', href: '#services' },
-    { name: 'Mes réalisations', href: '#realisations' },
+    { name: 'Réalisations', href: '#realisations' },
+    { name: 'Équipe', href: '#equipe' },
+    { name: 'Contact', href: '#contact' },
   ];
 
   // Prevent body scroll when mobile menu is open
@@ -81,8 +83,8 @@ export default function Navigation() {
                 />
               </motion.div>
               <div className="flex flex-col">
-                <span className="text-xl font-bold text-gray-900">Adbetton</span>
-                <span className="text-xs text-gray-600 font-medium">maçonnerie - menuiserie</span>
+                <span className="text-xl font-bold text-gray-900">SL Batiment</span>
+                <span className="text-xs text-gray-600 font-medium">gros œuvre - sol dur - plâtrerie</span>
               </div>
             </Link>
           </motion.div>
@@ -213,10 +215,10 @@ export default function Navigation() {
                 </motion.div>
                 <div className="flex flex-col">
                   <span className="text-xl font-bold text-foreground">
-                    Adbetton
+                    SL Batiment
                   </span>
                   <span className="text-xs text-gray-400 font-medium">
-                    maçonnerie - menuiserie
+                    gros œuvre - sol dur - plâtrerie
                   </span>
                 </div>
               </div>

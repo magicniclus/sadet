@@ -43,17 +43,17 @@ export default function Footer() {
                   />
                 </motion.div>
                 <span className="text-xl font-bold">
-                  Adbetton
+                  SL Bâtiment
                 </span>
               </div>
               <p className="text-slate-300 text-sm leading-relaxed">
-                Spécialiste en maçonnerie générale (gros second œuvre) et pose de menuiserie. Garantie décennale.
+                Spécialiste en gros œuvre, sols durs et plâtrerie en Île-de-France. Garantie décennale depuis 2018.
               </p>
               <a 
-                href="tel:0749229392" 
+                href="tel:0649096833" 
                 className="text-primary hover:text-primary/80 text-sm font-medium transition-colors"
               >
-                07 49 22 93 92
+                06 49 09 68 33
               </a>
             </motion.div>
 
@@ -92,11 +92,11 @@ export default function Footer() {
               <h3 className="text-lg font-semibold">Contact</h3>
               <div className="space-y-2">
                 <a 
-                  href="tel:0749229392"
+                  href="tel:0649096833"
                   className="text-slate-300 hover:text-white text-sm transition-colors duration-200 block flex items-center space-x-2"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>07 49 22 93 92</span>
+                  <span>06 49 09 68 33</span>
                 </a>
                 <p className="text-slate-400 text-xs">
                   Service gratuit 7j/7 de 9h à 19h
@@ -117,7 +117,7 @@ export default function Footer() {
               transition={{ duration: 0.6, delay: 0.3 }}
               viewport={{ once: true }}
             >
-              © {currentYear} Adbetton. Tous droits réservés.
+              © {currentYear} SL Bâtiment. Tous droits réservés.
             </motion.p>
 
             {/* Powered by */}

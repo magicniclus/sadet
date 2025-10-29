@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { TeamConfig, TeamMember } from '@/lib/config';
 
 interface TeamSectionProps {
+  id?: string;
   config?: TeamConfig;
   title?: string;
   subtitle?: string;
@@ -12,6 +13,7 @@ interface TeamSectionProps {
 }
 
 export default function TeamSection({
+  id,
   config,
   title = "Notre Équipe",
   subtitle = "Des professionnels passionnés à votre service",
@@ -23,7 +25,7 @@ export default function TeamSection({
   const displayedMembers = teamMembers.slice(0, 4);
 
   return (
-    <section className="py-16 md:py-24 bg-white">
+    <section id={id} className="py-16 md:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div

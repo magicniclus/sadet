@@ -21,49 +21,49 @@ export default function Home() {
   });
   const servicesData = [
     {
-      title: "Maçonnerie Générale",
-      subtitle: "Construction neuve et extension",
-      content: "Réalisation de fondations, dalles béton, murs porteurs, cloisons, escaliers en béton. Construction neuve et extension de maison avec garantie décennale.",
+      title: "Gros Œuvre",
+      subtitle: "Construction et structure",
+      content: "Réalisation de fondations, dalles béton, murs porteurs, cloisons, escaliers en béton. Expertise complète en gros œuvre pour tous vos projets de construction.",
       image: "/macon.png",
       gradientFrom: "#ff7e5f",
       gradientTo: "#feb47b"
     },
     {
-      title: "Joints de Pierres",
-      subtitle: "Technique traditionnelle à l'ancienne",
-      content: "Pose de pierres naturelles et réalisation de joints de pierres à l'ancienne. Spécialisation en rénovation de bâtiments anciens avec respect des techniques traditionnelles.",
+      title: "Sol Dur",
+      subtitle: "Revêtements et finitions",
+      content: "Pose de carrelage, béton ciré, chapes, ragréage. Spécialisation dans tous types de sols durs pour intérieur et extérieur.",
       image: "/joint-de-pierre.png",
       gradientFrom: "#667eea",
       gradientTo: "#764ba2"
     },
     {
-      title: "Ouvertures & Extensions",
-      subtitle: "Création et agrandissement",
-      content: "Création d'ouvertures dans murs porteurs, extensions de maison. Nous adaptons votre habitat à vos besoins avec expertise technique.",
+      title: "Plâtrerie",
+      subtitle: "Cloisons et finitions",
+      content: "Pose de cloisons, doublages, plafonds suspendus, enduits de finition. Travaux de plâtrerie traditionnelle et moderne.",
       image: "/extension.png",
       gradientFrom: "#28a745",
       gradientTo: "#20c997"
     },
     {
-      title: "Enduits de Façade",
-      subtitle: "Finitions extérieures",
-      content: "Application d'enduits de façade, finitions extérieures. Nous protégeons et embellissons vos murs avec des matériaux de qualité.",
+      title: "Rénovation",
+      subtitle: "Remise à neuf complète",
+      content: "Rénovation complète de bâtiments, mise aux normes, modernisation. Nous redonnons vie à vos espaces avec expertise.",
       image: "/facade.png",
       gradientFrom: "#fd7e14",
       gradientTo: "#ffc107"
     },
     {
-      title: "Assainissement",
-      subtitle: "Drainage et évacuation",
-      content: "Assainissement, drainage, murs de soutènement. Solutions complètes pour la gestion des eaux et la stabilité de vos constructions.",
+      title: "Construction",
+      subtitle: "Projets neufs",
+      content: "Construction de bâtiments neufs, extensions, surélévations. Accompagnement complet de votre projet de A à Z.",
       image: "/assainissement.png",
       gradientFrom: "#6f42c1",
       gradientTo: "#e83e8c"
     },
     {
-      title: "Terrassement",
-      subtitle: "Petits travaux de terrassement",
-      content: "Petits travaux de terrassement et finitions extérieures. Préparation de terrain et aménagements pour vos projets de construction.",
+      title: "Aménagement",
+      subtitle: "Espaces sur mesure",
+      content: "Aménagement d'espaces intérieurs et extérieurs, création d'espaces fonctionnels adaptés à vos besoins.",
       image: "/terrassement.png",
       gradientFrom: "#17a2b8",
       gradientTo: "#6c757d"
@@ -73,10 +73,10 @@ export default function Home() {
 
 
   const contactInfo = {
-    address: "8 avenues de moka\n35400 Saint-Malo\nRayon d'intervention : 50 km",
-    phone: "06 48 81 25 78",
-    email: "adbetton32@gmail.com",
-    mapEmbedUrl: "https://maps.google.com/maps?q=Saint-Malo,France&t=&z=10&ie=UTF8&iwloc=&output=embed"
+    address: "Île-de-France\nIntervention dans tous les départements\nParis et région parisienne",
+    phone: "06 49 09 68 33",
+    email: "contact@slbatiment.fr",
+    mapEmbedUrl: "https://maps.google.com/maps?q=Île-de-France,France&t=&z=9&ie=UTF8&iwloc=&output=embed"
   };
 
   return (
@@ -124,10 +124,11 @@ export default function Home() {
         buttonHref={config.about.sections[1].buttonHref}
         reversed={config.about.sections[1].reversed}
       />
-      <TeamSection config={config.team} />
+      <TeamSection id="equipe" config={config.team} />
       <ContactSection 
+        id="contact"
         title="Contactez-nous"
-        subtitle="Parlons de votre projet de maçonnerie générale, joints de pierres, extensions ou assainissement autour de Saint-Malo"
+        subtitle="Parlons de votre projet de gros œuvre, sol dur ou plâtrerie en Île-de-France"
         contactInfo={contactInfo} 
       />
 

@@ -25,12 +25,12 @@ export default function Hero({
   config,
   backgroundImage,
   backgroundVideo,
-  title = "Adbetton - Maçonnerie générale et pose de menuiserie",
-  description = "Auto-entrepreneur spécialisé en maçonnerie générale (gros second œuvre) et pose de menuiserie dans le secteur du bâtiment. Votre partenaire de confiance pour tous vos projets de construction et rénovation en Bretagne et Normandie.",
+  title = "SL Bâtiment - Expertise en gros œuvre et aménagement",
+  description = "Spécialisés en gros œuvre, sol dur et plâtrerie en Île-de-France. Votre partenaire de confiance pour tous vos projets de construction et rénovation depuis 2018.",
   bulletPoints = [
-    "Auto-entrepreneur avec garantie décennale",
-    "Équipe de 2 professionnels expérimentés",
-    "Intervention en Bretagne et Normandie"
+    "Entreprise SAS avec garantie décennale",
+    "Équipe de 2 à 5 professionnels expérimentés",
+    "Intervention en Île-de-France"
   ],
   googleReviewsWidget
 }: HeroProps) {

@@ -14,32 +14,31 @@ export interface SEOConfig {
 }
 
 export const seoConfig: SEOConfig = {
-  title: "Adbetton - Maçonnerie Générale & Pose de Menuiserie en Bretagne et Normandie",
-  description: "Adbetton, auto-entrepreneur spécialisé en maçonnerie générale (gros second œuvre) et pose de menuiserie. Devis gratuit en Ille-et-Vilaine, Côtes-d'Armor et Manche.",
+  title: "SL Bâtiment - Gros Œuvre, Sol Dur & Plâtrerie en Île-de-France",
+  description: "SL Bâtiment, entreprise spécialisée en gros œuvre, sols durs et plâtrerie. Devis gratuit en Île-de-France. Garantie décennale depuis 2018.",
   keywords: [
-    "maçonnerie générale Bretagne",
-    "gros second œuvre Ille-et-Vilaine",
-    "pose menuiserie Côtes-d'Armor",
-    "artisan maçon Manche",
-    "construction Bretagne",
-    "maçon Rennes",
-    "menuiserie Saint-Brieuc",
-    "maçonnerie Cherbourg",
-    "gros œuvre",
-    "cloisons",
+    "gros œuvre Île-de-France",
+    "sol dur Paris",
+    "plâtrerie région parisienne",
+    "construction Île-de-France",
+    "maçonnerie Paris",
+    "carrelage Hauts-de-Seine",
+    "cloisons Seine-Saint-Denis",
+    "béton ciré Val-de-Marne",
+    "chape Essonne",
     "devis gratuit",
-    "Adbetton",
-    "travaux maison",
+    "SL Bâtiment",
+    "travaux bâtiment",
     "garantie décennale",
-    "auto-entrepreneur bâtiment"
+    "entreprise SAS"
   ],
-  author: "Adbetton",
-  siteUrl: "https://adbetton.fr",
-  siteName: "Adbetton - Maçonnerie Générale",
+  author: "SL Bâtiment",
+  siteUrl: "https://slbatiment.fr",
+  siteName: "SL Bâtiment - Gros Œuvre & Plâtrerie",
   locale: "fr_FR",
   type: "website",
   image: "/og-image.jpg",
-  twitterHandle: "@adbetton"
+  twitterHandle: "@slbatiment"
 };
 
 export function generateMetadata(
@@ -116,46 +115,66 @@ export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "@id": `${seoConfig.siteUrl}#organization`,
-  "name": "Adbetton",
-  "legalName": "Adbetton",
+  "name": "SL Bâtiment",
+  "legalName": "Sadet Location",
   "url": seoConfig.siteUrl,
   "logo": `${seoConfig.siteUrl}/logo.png`,
   "image": `${seoConfig.siteUrl}/og-image.jpg`,
   "description": seoConfig.description,
   "founder": {
     "@type": "Person",
-    "name": "Adbetton"
+    "name": "Sadet Gundogdu"
   },
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "Bretagne",
+    "addressRegion": "Île-de-France",
     "addressCountry": "FR"
   },
   "contactPoint": {
     "@type": "ContactPoint",
-    "telephone": "+33749229392",
+    "telephone": "+33649096833",
     "contactType": "customer service",
-    "email": "adbetton32@gmail.com",
+    "email": "contact@slbatiment.fr",
     "availableLanguage": "French"
   },
   "areaServed": [
     {
       "@type": "AdministrativeArea",
-      "name": "Ille-et-Vilaine"
+      "name": "Paris"
     },
     {
       "@type": "AdministrativeArea", 
-      "name": "Côtes-d'Armor"
+      "name": "Hauts-de-Seine"
     },
     {
       "@type": "AdministrativeArea",
-      "name": "Manche"
+      "name": "Seine-Saint-Denis"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Val-de-Marne"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Seine-et-Marne"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Essonne"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Yvelines"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Val-d'Oise"
     }
   ],
   "serviceType": [
-    "Maçonnerie générale",
-    "Gros second œuvre", 
-    "Pose de menuiserie",
+    "Gros œuvre",
+    "Sol dur", 
+    "Plâtrerie",
     "Construction",
     "Rénovation"
   ],
@@ -183,16 +202,24 @@ export const servicesSchema = {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Maçonnerie générale",
-          "description": "Élévation de murs, cloisons, dalles, chapes, gros second œuvre"
+          "name": "Gros œuvre",
+          "description": "Fondations, dalles béton, murs porteurs, cloisons, escaliers en béton"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service", 
-          "name": "Pose de menuiserie",
-          "description": "Installation de fenêtres, portes, volets, cloisons"
+          "name": "Sol dur",
+          "description": "Pose de carrelage, béton ciré, chapes, ragréage"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service", 
+          "name": "Plâtrerie",
+          "description": "Pose de cloisons, doublages, plafonds suspendus, enduits de finition"
         }
       }
     ]
